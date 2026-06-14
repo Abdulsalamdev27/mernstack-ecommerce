@@ -155,3 +155,30 @@ User Model
 Create user.ts inside the models folder.
 
 The User model stores application-specific user information that may not be available directly from Clerk.
+
+Frontend Setup
+
+The frontend is built with React, TypeScript, Tailwind CSS, Shadcn UI, React Router, and Zustand.
+
+Install Frontend Dependencies
+
+Create the frontend application and install required packages.
+
+Core Packages
+npm inst
+all react-router-dom zustand
+Shadcn UI
+
+Tailwind CSS Setup
+
+Install Tailwind CSS:
+
+npm install tailwindcss @tailwindcss/vite
+
+Configure Tailwind according to the latest documentation.
+
+Import Tailwind in your global stylesheet:
+
+@import "tailwindcss";
+
+install Shadcn UI
