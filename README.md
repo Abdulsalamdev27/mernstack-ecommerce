@@ -155,3 +155,126 @@ User Model
 Create user.ts inside the models folder.
 
 The User model stores application-specific user information that may not be available directly from Clerk.
+
+
+Frontend Project Structure
+
+The application supports two views:
+
+Admin View
+Customer View
+
+The project is organized using a feature-based architecture to keep the code scalable and maintainable.
+
+Setup Shadcn Components
+
+Initialize and add components:
+
+npx shadcn@latest init
+
+Add the Button component:
+
+npx shadcn@latest add button
+
+Generated component:
+
+src/
+└── components/
+    └── ui/
+        └── button.tsx
+
+Main Entry File
+
+The application starts from main.tsx.
+
+Router Configuration
+
+Create a router.tsx file inside src.
+
+src/
+└── router.tsx
+
+Components Folder
+
+The components folder contains reusable UI components.
+
+components/
+├── ui/
+├── layouts/
+├── admin/
+└── customer/
+UI
+
+Reusable Shadcn components.
+
+components/ui/
+├── button.tsx
+├── input.tsx
+├── card.tsx
+└── dialog.tsx
+
+
+Layouts
+
+Shared page layouts.
+
+components/layouts/
+├── admin-layout.tsx
+└── customer-layout.tsx
+Admin Components
+
+Components used only by administrators.
+
+components/admin/
+├── sidebar.tsx
+├── navbar.tsx
+└── dashboard-card.tsx
+
+Customer Components
+
+Components used only by customers.
+
+components/customer/
+├── navbar.tsx
+├── hero.tsx
+└── footer.tsx
+
+Features Folder
+
+The features folder contains business logic grouped by domain.
+
+features/
+├── admin/
+└── customer/
+Admin Features
+features/admin/
+├── dashboard/
+├── users/
+└── settings/
+Customer Features
+features/customer/
+├── profile/
+├── orders/
+└── products/
+
+Each feature can cont
+Pages Folder
+
+The pages folder contains route-level pages.
+
+pages/
+├── admin/
+└── customer/
+Admin Pages
+pages/admin/
+├── dashboard-page.tsx
+├── users-page.tsx
+└── settings-page.tsx
+
+Customer Pages
+pages/customer/
+├── home-page.tsx
+├── profile-page.tsx
+└── products-page.tsx
+
+
