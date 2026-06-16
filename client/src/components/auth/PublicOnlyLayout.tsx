@@ -7,7 +7,7 @@ export function PublicOnlyLayout() {
   const { isBootstrapped, status } = useAuthStore();
   const location = useLocation();
 
-  if (!isLoaded) null;
+  if (!isLoaded) return null;
 
   if (isSignedIn && (!isBootstrapped || status === "loading")) {
     return null;
