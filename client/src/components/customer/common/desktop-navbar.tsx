@@ -4,6 +4,7 @@ import { useAuth } from "@clerk/react";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 import { Button } from '@/components/ui/button';
 import { useAuthStore } from '@/features/auth/store';
+import { CustomerMobileNavbar } from './mobile-navbar';
 
 type NavItem = {
   label: string;
@@ -123,6 +124,7 @@ export function CustomerNavbar(){
             <span className={cartBadge}>0</span>
             </Link>
             </nav>
+            <CustomerMobileNavbar isSignedIn={!!isSignedIn} />
         </div>
 
 
