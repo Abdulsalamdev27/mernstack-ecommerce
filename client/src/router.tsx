@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router-dom";
-import { CustomerLayout } from "./components/layout/AdminLayout";
+import { CustomerLayout } from "./components/layout/CustomerLayout";
 import { PublicOnlyLayout } from "./components/auth/PublicOnlyLayout";
 import { StoreHome } from "./pages/customer/Home";
 import { SignInPage } from "./pages/auth/sign-in";

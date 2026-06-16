@@ -7,8 +7,8 @@ export function ProtectedLayout() {
   const { isBootstrapped, status } = useAuthStore();
   const location = useLocation();
 
-  if (!isLoaded || (isSignedIn && (!isBootstrapped || status === "loading")))
-
+ if (!isLoaded || (isSignedIn && (!isBootstrapped || status === "loading"))) { return null; }
+ 
   if (!isSignedIn) {
     return (
       <Navigate
